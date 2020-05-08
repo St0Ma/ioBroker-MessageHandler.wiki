@@ -1,0 +1,1 @@
+Wiki zum ioBroker MessageHandler
