@@ -11,5 +11,5 @@ In Arbeit...
 **Multimedia**
 
 **Info**
-
+[Lüftungserinnerung (5.1)](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.0-Messages-Info)
 
