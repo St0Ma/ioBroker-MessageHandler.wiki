@@ -13,6 +13,8 @@ In Arbeit...
 * [2.1 Internetverbindung](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/2.0-Messages-Alarm)
 * [5.8 Gäste-Wlan](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.-Messages-Info)
 * [5.11 Songtitel](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.-Messages-Info)
+* [5.12 Letzter Anrufer](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.-Messages-Info)
+* [5.13 Verpasste Anrufe](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.-Messages-Info)
 
 **Wetter**
 * [4.2 Deutscher Wetterdienst (DWD)](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/4.-Messages-Warning)
