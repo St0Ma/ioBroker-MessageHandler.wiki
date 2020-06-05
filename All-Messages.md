@@ -2,15 +2,38 @@ In Arbeit...
 
 **Sicherheit**
 
-* [Fensterüberwachung (4.1)](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/4.0-Messages-Warning)
-* [Haustür (2.2)](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/2.0-Messages-Alarm)
+* [2.2 Haustür](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/2.0-Messages-Alarm)
+* [2.3 Alarmanlage](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/2.-Messages-Alarm)
+* [2.4 Bewegung Innen/Außenbereich](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/2.-Messages-Alarm)
+* [2.5 Wasseralarm](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/2.-Messages-Alarm)
+* [4.1 Fensterüberwachung](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/4.0-Messages-Warning)
+* [5.6 Bewegungserkennung Kamera](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.-Messages-Info)
 
-**Netzwerk**
-* [Internetverbindung (2.1)](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/2.0-Messages-Alarm)
+**Medien**
+* [2.1 Internetverbindung](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/2.0-Messages-Alarm)
+* [5.8 Gäste-Wlan](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.-Messages-Info)
+* [5.11 Songtitel](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.-Messages-Info)
 
-**Multimedia**
+**Wetter**
+* [4.2 Deutscher Wetterdienst (DWD)](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/4.-Messages-Warning)
+* [4.5 Frostwarnung](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/4.-Messages-Warning)
+* [5.2 Temperaturen](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.-Messages-Info)
+* [5.9 Regensensor](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.-Messages-Info)
 
-**Info**
+**Innenbereich**
+* [2.6 Haustürklingel](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/2.-Messages-Alarm)
+* [4.6 Lichterauswertung](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/4.-Messages-Warning)
+* [5.1 Lüftungserinnerung](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.0-Messages-Info)
+* [5.3 Batterie-Info](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.-Messages-Info)
+* [5.7 Steckdosen angeschalten](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.-Messages-Info)
 
-* [Lüftungserinnerung (5.1)](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.0-Messages-Info)
+**Außenbereich**
+* [4.3 Müllkalender](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/4.-Messages-Warning)
+* [5.6 Die Post war da](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.-Messages-Info)
 
+**Infos**
+* [2.6 Haustürklingel](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/2.-Messages-Alarm)
+* [2.7 Kühlschranktür](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/2.-Messages-Alarm)
+* [5.4 ioBroker Updates](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.-Messages-Info)
+* [5.5 Spritpreise](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.-Messages-Info)
+* [5.10 Coronavirus-Statistic](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.-Messages-Info)
