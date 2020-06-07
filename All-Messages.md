@@ -1,11 +1,11 @@
-In Arbeit...
-
 **Sicherheit**
 
 * [2.2 Haustür](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/2.0-Messages-Alarm)
 * [2.3 Alarmanlage](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/2.-Messages-Alarm)
 * [2.4 Bewegung Innen/Außenbereich](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/2.-Messages-Alarm)
 * [2.5 Wasseralarm](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/2.-Messages-Alarm)
+* [2.8 USV Stromausfall](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/2.-Messages-Alarm)
+* [2.9 USV Batterie defekt](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/2.-Messages-Alarm)
 * [4.1 Fensterüberwachung](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/4.0-Messages-Warning)
 * [5.6 Bewegungserkennung Kamera](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.-Messages-Info)
 
@@ -15,6 +15,7 @@ In Arbeit...
 * [5.12 Songtitel](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.-Messages-Info)
 * [5.13 Letzter Anrufer](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.-Messages-Info)
 * [5.14 Verpasste Anrufe](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.-Messages-Info)
+* [5.15 Logitech Harmony](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.-Messages-Info)
 
 **Wetter**
 * [4.2 Deutscher Wetterdienst (DWD)](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/4.-Messages-Warning)
@@ -32,6 +33,8 @@ In Arbeit...
 **Außenbereich**
 * [4.3 Müllkalender](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/4.-Messages-Warning)
 * [5.7 Die Post war da](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.-Messages-Info)
+* [5.16 Landroid Mover Parkposition](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.-Messages-Info)
+* [5.17 Landroid Mover Status](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/5.-Messages-Info)
 
 **Infos**
 * [2.6 Haustürklingel](https://github.com/St0Ma/ioBroker-MessageHandler/wiki/2.-Messages-Alarm)
